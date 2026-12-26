@@ -1,0 +1,31 @@
+{
+  "name": "snappy-example-playwright-vite",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test:e2e": "playwright test",
+    "snappy": "npm run build && get-snappy snapshot-run",
+    "snappy:dry-run": "npm run build && get-snappy snapshot-run --dry-run --check-flaky --out .snappy-dry-run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@get-snappy/cli": "^0.8.1",
+    "@get-snappy/playwright": "^0.1.1",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}
